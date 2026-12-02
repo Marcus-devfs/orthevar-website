@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { itemsForDelivery } from "@/content/gallery";
 import type { Delivery } from "@/content/types";
 import { formatDate } from "@/lib/format";
 
@@ -6,6 +7,7 @@ const statusLabel = {
   concluida: "Concluída",
   integrada: "Integrada",
   "em-desenvolvimento": "Em desenvolvimento",
+  planejada: "Em preparação",
 } as const;
 
 type DeliveryCardProps = {
@@ -42,12 +44,14 @@ export function DeliveryCard({ delivery, compact = false }: DeliveryCardProps) {
           ))}
         </ul>
       )}
-      <Link
-        href={`/galeria#${delivery.id}`}
-        className="mt-6 inline-flex text-sm text-gold underline decoration-gold/30 underline-offset-4 hover:decoration-gold"
-      >
-        Ver na galeria
-      </Link>
+      {itemsForDelivery(delivery.id).length > 0 ? (
+        <Link
+          href={`/galeria#${delivery.id}`}
+          className="mt-6 inline-flex text-sm text-gold underline decoration-gold/30 underline-offset-4 hover:decoration-gold"
+        >
+          Ver na galeria
+        </Link>
+      ) : null}
     </article>
   );
 }

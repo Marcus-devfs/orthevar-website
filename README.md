@@ -46,7 +46,7 @@ Uma imagem nova entra em `public/gallery` e ganha um item em `gallery.ts`. Um pl
 | `NEXT_PUBLIC_SITE_URL` | URL canônica, Open Graph, sitemap |
 | `NEXT_PUBLIC_DISCORD_URL` | Botão do Discord. Vazio oculta o link |
 | `NEXT_PUBLIC_GITHUB_URL` | Repositório público. O padrão é este site |
-| `NEXT_PUBLIC_MACOS_BUILD_URL` | Download só da build validada `prototipo-e1-r1` |
+| `NEXT_PUBLIC_MACOS_BUILD_URL` | Download só de uma build marcada com publicação pública. Hoje nenhuma tem arquivo publicado. |
 
 Não preencha o download com um endereço inventado. O arquivo deve estar numa GitHub Release, não na Vercel.
 
