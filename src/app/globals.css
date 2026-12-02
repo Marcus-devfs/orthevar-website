@@ -117,7 +117,8 @@ textarea:focus-visible {
   color: var(--parchment);
 }
 
-.status-em-desenvolvimento {
+.status-em-desenvolvimento,
+.status-planejada {
   color: var(--gold);
   border-style: dashed;
 }

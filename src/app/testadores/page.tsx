@@ -6,7 +6,7 @@ import { builds, downloadFor } from "@/content/builds";
 export const metadata: Metadata = {
   title: "Testadores",
   description:
-    "Builds macOS do protótipo de ORTHÉVAR, com requisitos e instalação. O download só aparece quando houver um link público real.",
+    "Builds macOS de ORTHÉVAR. A Entrega 3 foi validada no MacBook Air M5, mas ainda não há download público.",
 };
 
 export default function TestersPage() {
@@ -15,15 +15,15 @@ export default function TestersPage() {
   return (
     <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
       <SectionHeading as="h1" eyebrow="Testadores" title="Builds para macOS">
-        As builds pesadas não ficam neste site. O destino previsto é uma GitHub Release. Enquanto
-        esse endereço não estiver configurado, a página descreve as builds conhecidas e não inventa
-        um botão de download.
+        As builds pesadas não ficam neste site. O destino previsto é uma GitHub Release. Esta página
+        só mostra um botão quando esse arquivo existir de verdade.
       </SectionHeading>
       {!published ? (
         <p className="mt-8 max-w-3xl border border-dashed border-gold/35 px-5 py-4 text-sm leading-relaxed text-parchment/75">
-          Nenhuma build está publicada para download. A mais recente com validação formal no Mac é a
-          prototipo-e1-r1. A prototipo-e0-r1 também foi executada no Mac. A prototipo-e2-r1 foi
-          gerada, sem esse registro formal.
+          Os downloads públicos ainda não estão disponíveis. Não há uma GitHub Release com arquivo
+          de build. A build mais recente validada no MacBook Air M5 é a prototipo-e3-r4, dos
+          arredores da academia. Os requisitos e a instalação abaixo ficam prontos para quando o
+          arquivo for publicado.
         </p>
       ) : null}
       <div className="mt-12 space-y-8">

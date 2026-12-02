@@ -17,14 +17,39 @@ const gatekeeperSteps = [
 
 export const builds: GameBuild[] = [
   {
+    id: "prototipo-e3-r4",
+    version: "prototipo-e3-r4",
+    platform: "macOS",
+    date: "2026-12-02",
+    validated: true,
+    publicDownload: false,
+    summary:
+      "Build da Entrega 3, com os arredores da academia. Foi testada pessoalmente no MacBook Air M5 e aprovada, com o perfil gráfico recomendado para essa máquina. Não há GitHub Release nem arquivo público para download.",
+    changes: [
+      "Academia, terreno, vegetação, ponte, riacho, lago, escadaria, pátio e fonte.",
+      "Iluminação de fim de tarde e pontos para explorar a pé.",
+      "Perfil gráfico recomendado para o MacBook Air M5.",
+      "Painel F6 corrigido e mantido para ajustes gráficos temporários.",
+      "106 testes automatizados aprovados.",
+    ],
+    requirements: macRequirements,
+    install: gatekeeperSteps,
+    controls: [
+      "Os controles de movimento seguem os da Entrega 1.",
+      "F6: ajustes gráficos. R, com o painel aberto, volta ao perfil padrão.",
+      "F2 indica se o perfil padrão está ativo ou se houve ajuste no F6.",
+      "No MacBook, as teclas F podem exigir fn.",
+    ],
+  },
+  {
     id: "prototipo-e1-r1",
     version: "prototipo-e1-r1",
     platform: "macOS",
     date: "2026-12-02",
     validated: true,
-    publicDownload: true,
+    publicDownload: false,
     summary:
-      "Build da Entrega 1, validada no MacBook Air M5. É a build de jogo com validação formal registrada. O arquivo só aparece para download quando o endereço público está configurado.",
+      "Build da Entrega 1, validada no MacBook Air M5 no campo de testes. Não há arquivo público. A build jogável validada mais recente é a prototipo-e3-r4.",
     changes: [
       "Personagem provisório em terceira pessoa.",
       "Caminhar, correr, pular e esquivar, com animações.",

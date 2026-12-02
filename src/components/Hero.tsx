@@ -5,10 +5,10 @@ import { site } from "@/lib/site";
 export function Hero() {
   return (
     <section className="bg-ink">
-      <div className="relative aspect-[1474/898] w-full sm:aspect-auto sm:h-[68svh] sm:max-h-[760px]">
+      <div className="relative aspect-[640/334] w-full">
         <Image
-          src="/brand/key-art.jpg"
-          alt="Arte de direção: academia de magia entre montanhas, cachoeiras e uma ponte de pedra, com o símbolo e o nome ORTHÉVAR."
+          src="/gallery/entrega-3-academia.jpg"
+          alt="Captura da Entrega 3: o aprendiz caminha pelo caminho de terra em direção à academia de pedra, entre árvores e colinas."
           fill
           priority
           sizes="100vw"
@@ -37,7 +37,7 @@ export function Hero() {
           </Link>
         </div>
         <p className="mt-8 max-w-md text-xs leading-relaxed tracking-wide text-parchment/60 uppercase">
-          Arte de direção da academia entre as montanhas. Não é uma captura do jogo.
+          Captura real da Entrega 3, perfil do MacBook Air M5. Não é arte conceitual.
           Nome provisório, sem apresentação de registro jurídico.
         </p>
       </div>

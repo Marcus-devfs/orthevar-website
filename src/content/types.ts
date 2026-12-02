@@ -1,4 +1,4 @@
-export type DeliveryStatus = "concluida" | "integrada" | "em-desenvolvimento";
+export type DeliveryStatus = "concluida" | "integrada" | "em-desenvolvimento" | "planejada";
 
 export type Delivery = {
   id: string;
