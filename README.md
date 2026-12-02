@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ORTHÉVAR — site oficial
 
-## Getting Started
+Site do universo ORTHÉVAR e do primeiro jogo, **A Profecia dos Guardiões**. Projeto independente em desenvolvimento. O nome é provisório e não é apresentado como registro jurídico.
 
-First, run the development server:
+## Arquitetura
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+Next.js 16 (App Router), TypeScript, Tailwind CSS e Lucide. As páginas são estáticas. O que muda com o tempo — entregas, galeria e builds — fica em `src/content`, para uma entrega nova não exigir reconstruir o layout.
+
+Não há autenticação nem banco de dados. O formulário de interesse não envia dados. Builds pesadas não são hospedadas aqui: o download de macOS só aparece se `NEXT_PUBLIC_MACOS_BUILD_URL` apontar para uma release real.
+
+## Pastas
+
+```
+src/app                rotas, metadados, ícone, sitemap
+src/components         Header, Footer, Hero, seções e cartões
+src/content            entregas, galeria, builds, universo e atualizações
+src/lib                endereço do site e links configuráveis
+public/brand           arte de direção e símbolo
+public/gallery         capturas reais do protótipo
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Rodar localmente
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm install
+cp .env.example .env.local
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Abra [http://localhost:3000](http://localhost:3000).
 
-## Learn More
+## Conteúdo
 
-To learn more about Next.js, take a look at the following resources:
+- `src/content/deliveries.ts` — entregas da timeline.
+- `src/content/gallery.ts` — imagens, vídeos e espaços futuros.
+- `src/content/builds.ts` — builds, requisitos e instalação.
+- `src/content/universe.ts` — textos do universo, só com o que a documentação narrativa já aprovou.
+- `src/content/updates.ts` — notas da página inicial.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Uma imagem nova entra em `public/gallery` e ganha um item em `gallery.ts`. Um placeholder usa `kind: "placeholder"` e não abre lightbox.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Links que dependem de configuração
 
-## Deploy on Vercel
+| Variável | Efeito |
+| --- | --- |
+| `NEXT_PUBLIC_SITE_URL` | URL canônica, Open Graph, sitemap |
+| `NEXT_PUBLIC_DISCORD_URL` | Botão do Discord. Vazio oculta o link |
+| `NEXT_PUBLIC_GITHUB_URL` | Repositório público. O padrão é este site |
+| `NEXT_PUBLIC_MACOS_BUILD_URL` | Download só da build validada `prototipo-e1-r1` |
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Não preencha o download com um endereço inventado. O arquivo deve estar numa GitHub Release, não na Vercel.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Publicar na Vercel
+
+1. Envie este repositório ao GitHub (`Marcus-devfs/orthevar-website`).
+2. Na Vercel, importe o repositório. O framework é Next.js e o comando de build é `npm run build`.
+3. Em Settings → Environment Variables, defina `NEXT_PUBLIC_SITE_URL` com o endereço final, por exemplo `https://orthevar.vercel.app`.
+4. Deixe Discord e a build vazios até existirem links reais.
+5. Faça o deploy. Depois de um domínio próprio, atualize `NEXT_PUBLIC_SITE_URL` e publique de novo.
+
+## Verificação
+
+```bash
+npm run lint
+npx tsc --noEmit
+npm run build
+```
