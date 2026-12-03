@@ -15,12 +15,12 @@ const phases = [
     text: "Fundação técnica, personagem em terceira pessoa, aprendiz com roupas e varinha, e os arredores exploráveis da academia. A Entrega 3 foi validada no MacBook Air M5.",
   },
   {
-    title: "Em preparação",
-    text: "A Entrega 4 ainda não está implementada. O trabalho seguinte é a magia e o primeiro combate.",
+    title: "Em teste experimental",
+    text: "A Entrega 4 já tem Raio Arcano, Impacto Arcano, Escudo Arcano e um boneco de treino. A pré-release v0.4.0 está pública para macOS e ainda aguarda validação no Mac.",
   },
   {
     title: "Próximas etapas",
-    text: "Raio Arcano, Impacto Arcano, Escudo Arcano, um boneco de treinamento e uma estrutura para novos feitiços. São objetivos, não recursos do jogo hoje.",
+    text: "Duelo, criaturas, progressão e novas regiões ainda não começaram. Os feitiços da v0.4.0 são o primeiro ensaio, não o sistema definitivo.",
   },
 ];
 

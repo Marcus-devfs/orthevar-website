@@ -73,6 +73,11 @@ export function GalleryGrid({ items }: GalleryGridProps) {
 function Caption({ item }: { item: GalleryMedia }) {
   return (
     <span className="mt-3 block">
+      {item.origin ? (
+        <span className="mb-1 block text-[0.68rem] tracking-[0.16em] text-gold uppercase">
+          {item.origin === "conceito" ? "Direção de arte" : "Captura do protótipo"}
+        </span>
+      ) : null}
       <span className="block text-sm leading-relaxed text-parchment/85">{item.caption}</span>
       <time className="mt-2 block text-xs tracking-wide text-parchment/50 uppercase" dateTime={item.date}>
         {formatDate(item.date)}

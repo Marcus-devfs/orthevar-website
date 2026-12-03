@@ -26,7 +26,7 @@ export const universeSections: UniverseSection[] = [
       "O que já está decidido é o lugar da magia no mundo. Ela não é só uma ferramenta de combate. Aparece em aulas, tarefas, arquitetura, objetos, proteção, investigação e tradições.",
       "As categorias previstas são ataque, defesa, controle, mobilidade, cura, investigação, invocação e magia proibida. O aprendizado acontece com professores, prática, livros, exploração, artefatos e missões. A casa escolhida na academia não bloqueia uma categoria de magia.",
     ],
-    note: "No protótipo público de hoje ainda não há feitiço jogável. A varinha da Entrega 2 é um objeto provisório, sem magia.",
+    note: "A build experimental v0.4.0 já testa Raio Arcano, Impacto Arcano e Escudo Arcano no campo de treino. Não é a versão final. O arquivo para macOS está na Release pública.",
   },
   {
     id: "academia",

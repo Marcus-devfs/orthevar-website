@@ -24,7 +24,8 @@ export function CommunitySection({ discordUrl, githubUrl }: CommunitySectionProp
         <article className="border border-gold/20 bg-arcane/30 p-6">
           <h3 className="font-display text-2xl text-parchment">GitHub</h3>
           <p className="mt-4 text-sm leading-relaxed text-parchment/75">
-            O repositório do jogo permanece fechado. O endereço público disponível hoje é o deste site.
+            O código do jogo permanece fechado. A versão de teste para macOS está na Release pública
+            v0.4.0. O endereço abaixo é o repositório deste site.
           </p>
           <a href={githubUrl} className="btn btn-ghost mt-5">
             Abrir o repositório do site
