@@ -1,5 +1,6 @@
 import type { GameBuild } from "./types";
 import { macosBuildUrl } from "@/lib/site";
+import { experimentalRelease } from "./release";
 
 const macRequirements = [
   "macOS 11 ou mais recente.",
@@ -16,6 +17,38 @@ const gatekeeperSteps = [
 ];
 
 export const builds: GameBuild[] = [
+  {
+    id: "v0.4.0",
+    version: "v0.4.0",
+    platform: "macOS",
+    date: "2026-12-02",
+    validated: false,
+    publicDownload: true,
+    summary:
+      "Pré-release experimental E4 R1, commit 9cb71c8, para Mac com Apple Silicon. Traz os primeiros feitiços e o boneco de treino. O arquivo está na Release pública v0.4.0. Ainda não é a versão final e a validação no Mac segue em aberto.",
+    changes: [
+      "Raio Arcano, Impacto Arcano e Escudo Arcano.",
+      "Boneco de treinamento à direita do início dos arredores.",
+      "HUD com vida, feitiços e recargas.",
+      "Câmera de mira por cima do ombro.",
+      "Varinha que pode ser sacada ou guardada.",
+    ],
+    requirements: [
+      "Mac com Apple Silicon.",
+      "Teclado e mouse.",
+      "Build experimental, ainda sem validação registrada no MacBook Air M5.",
+    ],
+    install: gatekeeperSteps,
+    controls: [
+      "X: sacar ou guardar a varinha.",
+      "1, 2 e 3: selecionar o feitiço.",
+      "Botão esquerdo: conjurar.",
+      "Botão direito: ativar ou desativar o escudo.",
+      "T: ataque do boneco de treino.",
+      "Esc: menu.",
+      "No menu, abra Cena: Arredores da academia. O treino fica à direita do ponto inicial.",
+    ],
+  },
   {
     id: "prototipo-e3-r4",
     version: "prototipo-e3-r4",
@@ -116,6 +149,7 @@ export const builds: GameBuild[] = [
 ];
 
 export function downloadFor(build: GameBuild) {
+  if (build.version === experimentalRelease.version) return experimentalRelease.publicUrl;
   if (!build.publicDownload) return null;
   return macosBuildUrl();
 }

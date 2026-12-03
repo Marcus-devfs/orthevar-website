@@ -3,14 +3,14 @@ export const site = {
   game: "A Profecia dos Guardiões",
   tagline: "Um universo. Muitas histórias. Um destino.",
   description:
-    "Site oficial de ORTHÉVAR, universo original de fantasia em desenvolvimento. O primeiro jogo, A Profecia dos Guardiões, já tem os arredores da academia exploráveis. A magia e o combate vêm a seguir.",
+    "Site oficial de ORTHÉVAR, um RPG de fantasia em desenvolvimento. O protótipo experimental explora os arredores da academia e testa os primeiros feitiços.",
   nameNote:
     "ORTHÉVAR é um nome provisório aprovado para o desenvolvimento visual. Este site não apresenta a marca como registro jurídico.",
 } as const;
 
 export const nav = [
   { href: "/", label: "Início" },
-  { href: "/universo", label: "O universo" },
+  { href: "/universo", label: "O Jogo" },
   { href: "/desenvolvimento", label: "Desenvolvimento" },
   { href: "/galeria", label: "Galeria" },
   { href: "/testadores", label: "Testadores" },

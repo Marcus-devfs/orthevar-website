@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { GalleryGrid } from "@/components/GalleryGrid";
 import { SectionHeading } from "@/components/SectionHeading";
 import { deliveries } from "@/content/deliveries";
-import { itemsForDelivery } from "@/content/gallery";
+import { conceptArt, itemsForDelivery } from "@/content/gallery";
 
 export const metadata: Metadata = {
   title: "Galeria",
@@ -14,9 +14,9 @@ export default function GalleryPage() {
   return (
     <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
       <SectionHeading as="h1" eyebrow="Galeria" title="Capturas do protótipo">
-        As imagens da Entrega 3 mostram os arredores da academia na build validada no MacBook Air
-        M5. As entregas anteriores incluem a cena de prova do pipeline e o campo de testes. Não há
-        vídeo de exploração publicado e não há imagens inventadas do jogo final.
+        As capturas mostram o protótipo, da fundação técnica aos primeiros feitiços. A direção de
+        arte fica numa seção própria e não representa uma tela do jogo. Não há vídeo de exploração
+        publicado.
       </SectionHeading>
       <div className="mt-16 space-y-16">
         {deliveries
@@ -32,6 +32,15 @@ export default function GalleryPage() {
               <GalleryGrid items={itemsForDelivery(delivery.id)} />
             </section>
           ))}
+        <section id="direcao" className="scroll-mt-28">
+          <div className="mb-6">
+            <h2 className="font-display text-3xl text-parchment">
+              Direção de arte
+              <span className="mt-1 block text-lg text-gold">Conceitos, não capturas</span>
+            </h2>
+          </div>
+          <GalleryGrid items={conceptArt} />
+        </section>
       </div>
     </div>
   );

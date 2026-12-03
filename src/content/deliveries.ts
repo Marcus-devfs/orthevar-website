@@ -74,20 +74,28 @@ export const deliveries: Delivery[] = [
     id: "entrega-4",
     number: 4,
     name: "Magia e primeiro combate",
-    status: "planejada",
-    date: null,
-    summary: "Próxima etapa. Os feitiços abaixo ainda não estão no jogo.",
+    status: "experimental",
+    date: "2026-12-02",
+    summary:
+      "Build experimental v0.4.0, com os primeiros feitiços. Ainda aguarda validação no Mac.",
     description:
-      "Não há pull request nem implementação da Entrega 4 no repositório. Ela está em preparação. O objetivo é o primeiro conjunto de feitiços e um combate inicial, em estrutura modular para receber novos feitiços depois. Nada desta lista está jogável hoje.",
+      "A Entrega 4 existe como versão experimental, não como entrega aprovada. A pré-release v0.4.0 (E4 R1, commit 9cb71c8) coloca no campo de treino o Raio Arcano, o Impacto Arcano e o Escudo Arcano, além de um boneco, vida, recargas e uma câmera de mira por cima do ombro. O pull request segue em rascunho, aguardando validação no Mac. Animações, efeitos, áudio e balanceamento ainda evoluem. O arquivo de teste para macOS está na Release pública v0.4.0.",
     highlights: [
-      "Raio Arcano, planejado.",
-      "Impacto Arcano, planejado.",
-      "Escudo Arcano, planejado.",
-      "Boneco de treinamento, planejado.",
-      "Sistema inicial de cooldown, planejado.",
-      "Estrutura modular para novos feitiços, planejada.",
+      "Raio Arcano, com mira e projétil.",
+      "Impacto Arcano, uma onda que empurra alvos.",
+      "Escudo Arcano, proteção temporária.",
+      "Boneco de treinamento para dano e defesa.",
+      "HUD com vida, feitiços e recargas.",
+      "Câmera por cima do ombro, voltada ao alvo.",
     ],
   },
+];
+
+export const upcoming = [
+  "Duelo com um oponente simples",
+  "Criaturas",
+  "Progressão",
+  "Academia habitada e novas regiões",
 ];
 
 export function getDelivery(id: string) {

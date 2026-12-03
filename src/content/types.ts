@@ -1,4 +1,9 @@
-export type DeliveryStatus = "concluida" | "integrada" | "em-desenvolvimento" | "planejada";
+export type DeliveryStatus =
+  | "concluida"
+  | "integrada"
+  | "em-desenvolvimento"
+  | "planejada"
+  | "experimental";
 
 export type Delivery = {
   id: string;
@@ -21,6 +26,7 @@ export type GalleryImage = {
   alt: string;
   caption: string;
   date: string;
+  origin?: "captura" | "conceito";
 };
 
 export type GalleryVideo = {
@@ -34,6 +40,7 @@ export type GalleryVideo = {
   alt: string;
   caption: string;
   date: string;
+  origin?: "captura" | "conceito";
 };
 
 export type GalleryPlaceholder = {

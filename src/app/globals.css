@@ -118,9 +118,14 @@ textarea:focus-visible {
 }
 
 .status-em-desenvolvimento,
-.status-planejada {
+.status-planejada,
+.status-experimental {
   color: var(--gold);
   border-style: dashed;
+}
+
+.status-experimental {
+  background: rgb(28 46 74 / 80%);
 }
 
 .field {
@@ -153,6 +158,54 @@ textarea:focus-visible {
   text-transform: uppercase;
 }
 
+.hero-scene {
+  transform: translate3d(calc(var(--mx, 0) * 18px), calc(var(--my, 0) * 12px), 0) scale(1.06);
+  transition: transform 180ms linear;
+}
+
+.tilt {
+  transition: transform 420ms ease, border-color 420ms ease;
+}
+
+.tilt:hover {
+  transform: perspective(900px) translateY(-6px);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  animation: rise 700ms ease forwards;
+  animation-play-state: paused;
+}
+
+.reveal.is-in {
+  animation-play-state: running;
+}
+
+.mote {
+  animation: mote 7s ease-in-out infinite;
+}
+
+@keyframes rise {
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes mote {
+  0%,
+  100% {
+    opacity: 0.2;
+    transform: translateY(0);
+  }
+
+  50% {
+    opacity: 0.85;
+    transform: translateY(-22px);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -163,5 +216,13 @@ textarea:focus-visible {
   *::after {
     animation: none !important;
     transition: none !important;
+  }
+
+  .hero-scene,
+  .tilt,
+  .tilt:hover,
+  .reveal {
+    transform: none;
+    opacity: 1;
   }
 }

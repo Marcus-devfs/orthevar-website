@@ -47,7 +47,7 @@ export function Header() {
         </nav>
 
         <Link href="/comunidade" className="btn btn-solid hidden lg:inline-flex">
-          Acompanhar
+          Acompanhar o projeto
         </Link>
 
         <button

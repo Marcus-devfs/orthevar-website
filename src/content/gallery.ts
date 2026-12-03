@@ -1,4 +1,4 @@
-import type { GalleryItem, GalleryMedia } from "./types";
+import type { GalleryImage, GalleryItem, GalleryMedia } from "./types";
 
 export const galleryItems: GalleryItem[] = [
   {
@@ -96,6 +96,7 @@ export const galleryItems: GalleryItem[] = [
     alt: "Aprendiz de costas caminhando por um caminho de terra em direção à academia de pedra, com torres, árvores e colinas ao fim da tarde.",
     caption: "Academia e arredores. Perfil gráfico recomendado para o MacBook Air M5.",
     date: "2026-12-02",
+    origin: "captura",
   },
   {
     kind: "image",
@@ -118,6 +119,7 @@ export const galleryItems: GalleryItem[] = [
     alt: "Aprendiz correndo sobre uma ponte de pedra, com água à esquerda e a fachada da academia à frente.",
     caption: "Ponte de pedra sobre o riacho, na chegada à academia.",
     date: "2026-12-02",
+    origin: "captura",
   },
   {
     kind: "image",
@@ -140,6 +142,7 @@ export const galleryItems: GalleryItem[] = [
     alt: "Aprendiz no pátio de pedra, entre arcos, um banco de madeira, uma lanterna e árvores.",
     caption: "Pátio de pedra, com bancos, arcos e lanternas.",
     date: "2026-12-02",
+    origin: "captura",
   },
   {
     kind: "image",
@@ -151,6 +154,7 @@ export const galleryItems: GalleryItem[] = [
     alt: "Aprendiz diante de uma fonte de pedra no centro do pátio, com arcos e bancos ao redor.",
     caption: "Fonte no centro do pátio.",
     date: "2026-12-02",
+    origin: "captura",
   },
   {
     kind: "image",
@@ -185,6 +189,121 @@ export const galleryItems: GalleryItem[] = [
     caption:
       "A mesma entrada em dois perfis. À esquerda, tudo ligado. À direita, o perfil padrão do MacBook Air M5, aprovado para esta fase.",
     date: "2026-12-02",
+    origin: "captura",
+  },
+  {
+    kind: "image",
+    id: "e4-treino",
+    deliveryId: "entrega-4",
+    src: "/gallery/entrega-4-treino.jpg",
+    width: 1024,
+    height: 576,
+    alt: "Aprendiz de costas diante de um boneco de treino, com a HUD de vida e os feitiços Raio Arcano, Impacto Arcano e Escudo Arcano.",
+    caption:
+      "Campo de treino da build experimental. A HUD mostra vida, feitiços e recarga. Ainda não é a apresentação final.",
+    date: "2026-12-02",
+    origin: "captura",
+  },
+  {
+    kind: "image",
+    id: "e4-sequencia",
+    deliveryId: "entrega-4",
+    src: "/gallery/entrega-4-sequencia.jpg",
+    width: 1024,
+    height: 495,
+    alt: "Sequência de capturas do aprendiz conjurando raio, impacto e escudo contra um boneco de treino.",
+    caption:
+      "Sequência real dos três feitiços: raio, impacto e escudo, com o boneco de treinamento.",
+    date: "2026-12-02",
+    origin: "captura",
+  },
+  {
+    kind: "image",
+    id: "e4-conjuracao",
+    deliveryId: "entrega-4",
+    src: "/gallery/entrega-4-conjuracao.jpg",
+    width: 1024,
+    height: 189,
+    alt: "Cinco poses do aprendiz sacando a varinha e apontando, em um estudo de animação sobre fundo cinza.",
+    caption:
+      "Estudo de animação do conjuro, feito no ambiente de desenvolvimento. Não é uma captura do Mac.",
+    date: "2026-12-02",
+    origin: "captura",
+  },
+];
+
+export const conceptArt: GalleryImage[] = [
+  {
+    kind: "image",
+    id: "conceito-hero",
+    deliveryId: "direcao",
+    src: "/concept/hero.jpg",
+    width: 1280,
+    height: 720,
+    alt: "Arte de direção: aprendiz de capa azul lança um feitiço azul contra um boneco de madeira, com a academia ao fundo.",
+    caption: "Abertura do site. Direção de arte do tom visual, não uma captura do jogo.",
+    date: "2026-12-02",
+    origin: "conceito",
+  },
+  {
+    kind: "image",
+    id: "conceito-paisagem",
+    deliveryId: "direcao",
+    src: "/concept/paisagem-academia.jpg",
+    width: 1024,
+    height: 573,
+    alt: "Arte de direção de uma academia de pedra entre árvores vermelhas, à beira de um lago.",
+    caption: "Paisagem de direção para regiões que o protótipo ainda não construiu.",
+    date: "2026-12-02",
+    origin: "conceito",
+  },
+  {
+    kind: "image",
+    id: "conceito-lobo",
+    deliveryId: "direcao",
+    src: "/concept/lobo.jpg",
+    width: 1152,
+    height: 864,
+    alt: "Conceito visual de um lobo escuro em uma floresta ao anoitecer.",
+    caption: "Lobo sombrio. Conceito visual, sem lugar definido na história e ausente do protótipo.",
+    date: "2026-12-02",
+    origin: "conceito",
+  },
+  {
+    kind: "image",
+    id: "conceito-golem",
+    deliveryId: "direcao",
+    src: "/concept/golem.jpg",
+    width: 1152,
+    height: 864,
+    alt: "Conceito visual de um golem de pedra em um claustro em ruínas.",
+    caption: "Golem de pedra. Ideia visual em desenvolvimento, não uma criatura implementada.",
+    date: "2026-12-02",
+    origin: "conceito",
+  },
+  {
+    kind: "image",
+    id: "conceito-espirito",
+    deliveryId: "direcao",
+    src: "/concept/espirito.jpg",
+    width: 1152,
+    height: 864,
+    alt: "Conceito visual de um espírito de névoa violeta sob um arco de pedra.",
+    caption: "Espírito corrompido. Direção de arte, não um inimigo do jogo atual.",
+    date: "2026-12-02",
+    origin: "conceito",
+  },
+  {
+    kind: "image",
+    id: "conceito-guardiao",
+    deliveryId: "direcao",
+    src: "/concept/guardiao.jpg",
+    width: 1152,
+    height: 864,
+    alt: "Conceito visual de um guardião antigo de capa azul em um salão de pedra.",
+    caption: "Guardião antigo. Estudo visual. Os guardiões da campanha continuam provisórios.",
+    date: "2026-12-02",
+    origin: "conceito",
   },
 ];
 

@@ -16,10 +16,9 @@ export default function DevelopmentPage() {
   return (
     <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
       <SectionHeading as="h1" eyebrow="Desenvolvimento" title="Entregas do protótipo">
-        As entregas 0 a 3 estão concluídas. A Entrega 3, os arredores da academia, foi validada no
-        MacBook Air M5 e integrada à linha principal. A Entrega 4, magia e combate, está em
-        preparação: os feitiços listados ainda não existem no jogo. O repositório do jogo permanece
-        fechado, então esta página não publica links que não abrem.
+        As entregas 0 a 3 estão concluídas. A Entrega 4 é experimental: os primeiros feitiços já
+        estão na pré-release pública v0.4.0, ainda sem validação final no Mac. O código do jogo
+        permanece fechado.
       </SectionHeading>
       <div className="mt-16">
         <Timeline deliveries={deliveries} />

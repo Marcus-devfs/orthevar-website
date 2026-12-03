@@ -8,6 +8,7 @@ const statusLabel = {
   integrada: "Integrada",
   "em-desenvolvimento": "Em desenvolvimento",
   planejada: "Em preparação",
+  experimental: "Experimental",
 } as const;
 
 type DeliveryCardProps = {
